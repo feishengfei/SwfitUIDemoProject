@@ -1,0 +1,43 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Xcode
+xcuserdata/
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+*.xcuserstate
+
+# Build & derived data
+DerivedData/
+build/
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Swift Package Manager
+# Packages/
+# Package.pins
+# .swiftpm/configuration/registries.json
+# .swiftpm/xcode/package.xcworkspace/contents.xcworkspacedata
+
+# CocoaPods (按需打开注释)
+# Pods/
+# Podfile.lock 一般保留，不要 ignore
+
+# Carthage
+# Carthage/Build
+
+# fastlane
+# fastlane/report.xml
+# fastlane/Preview.html
+# fastlane/screenshots/**/*.png
+# fastlane/test_output
+
+# Other editor temp
+*.swp
+*~
