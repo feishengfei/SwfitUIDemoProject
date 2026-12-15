@@ -9,20 +9,25 @@ import SwiftUI
 
 struct StructuredConcurrencyView: View {
     var body: some View {
-        Button("do SomeThing") {
-            doSomething()
+        Button(action: {
+            Task {
+                await doSomething()
+            }
+        }) {
+            Text("Do Something")
         }
         .padding()
     }
     
-    func doSomething() {
+    func doSomething() async {
         print("Start \(Date())")
-        takesTooLong()
+        await takesTooLong()
         print("End \(Date())")
     }
     
-    func takesTooLong() {
-       sleep(5)
+    func takesTooLong() async {
+        //sleep(5)
+        try? await Task.sleep(nanoseconds: 5_000_000_000)
         print("Async task completed at \(Date())")
     }
 }
