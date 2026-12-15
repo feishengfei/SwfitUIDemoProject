@@ -12,7 +12,8 @@ struct DemoProjectApp: App {
     var body: some Scene {
         WindowGroup {
             // ContentView()
-            StateDemoView()
+            // StateDemoView()
+            StructuredConcurrencyView()
         }
     }
 }
