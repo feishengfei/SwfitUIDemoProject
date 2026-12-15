@@ -13,7 +13,8 @@ struct DemoProjectApp: App {
         WindowGroup {
             // ContentView()
             // StateDemoView()
-            StructuredConcurrencyView()
+            // StructuredConcurrencyView()
+            GreetingView()
         }
     }
 }
