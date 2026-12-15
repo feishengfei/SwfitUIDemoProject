@@ -7,6 +7,11 @@
 
 import SwiftUI
 
+enum DurationError: Error {
+    case tooLong
+    case tooShort
+}
+
 struct StructuredConcurrencyView: View {
     var body: some View {
         Button(action: {
@@ -21,15 +26,33 @@ struct StructuredConcurrencyView: View {
     
     func doSomething() async {
         print("Start \(Date())")
-        async let result = takesTooLong()
+        
+        do {
+            async let errResult = takesTooLong(delay: 25)
+            let r = try await errResult
+            print("errResult: \(r)")
+        } catch DurationError.tooShort {
+            print("Error: Duration too short")
+        } catch DurationError.tooLong {
+            print("Error: Duration too long")
+        } catch {
+            print("Unknown error")
+        }
         print("After async-let \(Date())")
-        print("result = \(await result)")
         print("End \(Date())")
     }
     
-    func takesTooLong() async -> Date{
-        sleep(5)
-        // try? await Task.sleep(nanoseconds: 5_000_000_000)
+    func takesTooLong(delay: UInt32) async throws -> Date{
+        
+        if delay < 5 {
+            throw DurationError.tooShort
+        } else if delay > 20 {
+            throw DurationError.tooLong
+        }
+        
+        
+        //sleep(delay)
+        try? await Task.sleep(nanoseconds: 5_000_000_000)
         print("Async task completed at \(Date())")
         return Date()
     }
