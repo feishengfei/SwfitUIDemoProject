@@ -16,12 +16,24 @@ struct StructuredConcurrencyView: View {
     var body: some View {
         Button(action: {
             Task {
-                await doSomething()
+                await doSomethingWithTaskGroup()
             }
         }) {
             Text("Do Something")
         }
         .padding()
+    }
+    
+    func doSomethingWithTaskGroup() async {
+        await withTaskGroup(of: Void.self) { group in
+            for i in 1...5 {
+                group.addTask {
+                    if let result = try? await takesTooLong(delay: 10) {
+                        print("Completed Task \(i) = \(result)")
+                    }
+                }
+            }
+        }
     }
     
     func doSomething() async {
