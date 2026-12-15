@@ -18,25 +18,38 @@ struct StateDemoView: View {
     
     var colors: [Color] = [.black, .red, .green, .blue]
     var colornames = ["Black", "Red", "Green", "Blue"]
+    @State private var colorIndex = 0
     
     
     var body: some View {
         VStack {
-            Spacer()
-            TextField("Enter user name", text: $userName)
-            
-           
-            Text(userName)
-            
+            Image(systemName: wifiEnabled ? "wifi" : "wifi.slash")
+                .resizable()
+                .aspectRatio(contentMode: .fit)
             Toggle(isOn: $wifiEnabled) {
                 Text("Enable Wi-Fi")
             }
+            Divider()
             
-            Image(systemName: wifiEnabled ? "wifi" : "wifi.slash").resizable().aspectRatio(contentMode: .fit)
+            TextField("Enter user name", text: $userName)
+            Text(userName)
+            Divider()
+
             Text("Hello, World!")
                 .font(.largeTitle)
                 .rotationEffect(.degrees(rotation))
-            Slider(value: $rotation, in: 0...360, step: 0.1)
+                .animation(.easeInOut(duration:2))
+                .foregroundColor(colors[colorIndex])
+            Slider(value: $rotation, in: 0...360, step: 0.1).padding()
+            Divider()
+
+            Picker(selection: $colorIndex, label: Text("Color")) {
+                ForEach ( 0 ..< colornames.count, id:\.self) { color in
+                    Text(colornames[color]).foregroundColor(colors[color])
+                }
+            }
+            .pickerStyle(.wheel)
+            .padding()
             
             Spacer()
         }
