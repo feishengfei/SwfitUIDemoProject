@@ -21,14 +21,17 @@ struct StructuredConcurrencyView: View {
     
     func doSomething() async {
         print("Start \(Date())")
-        await takesTooLong()
+        async let result = takesTooLong()
+        print("After async-let \(Date())")
+        print("result = \(await result)")
         print("End \(Date())")
     }
     
-    func takesTooLong() async {
-        //sleep(5)
-        try? await Task.sleep(nanoseconds: 5_000_000_000)
+    func takesTooLong() async -> Date{
+        sleep(5)
+        // try? await Task.sleep(nanoseconds: 5_000_000_000)
         print("Async task completed at \(Date())")
+        return Date()
     }
 }
 
