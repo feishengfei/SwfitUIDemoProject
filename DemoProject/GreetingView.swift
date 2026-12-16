@@ -65,32 +65,21 @@ struct TextView: View {
 }
 
 
+
 struct GreetingView: View {
+    let messages: [DataItemModel] = [
+        .init(text: "Hello there!", color: .green),
+        .init(text: "Welcome to Swift Programming", color: .gray),
+        .init(text: "Are you ready to,", color: .yellow),
+        .init(text: "start exploring?", color: .red),
+        .init(text: "Boom", color: .purple),
+        .init(text: "soso", color: .blue)
+    ]
     var body: some View {
-        
         VStack(alignment: .leading) {
-            //Text("Hello there!").modifier(PoppedText(bgcolor: .green))
-            Text("Hello there!").poppedText(.green)
-            // Text("Welcome to Swift Programming").modifier(PoppedText(bgcolor: .gray))
-            Text("Welcome to Swift Programming").poppedText(.gray)
-
-            Text("Are you ready to,").poppedText(.yellow)
-            Text("start exploring?").poppedText(.red)
-            Text("Boom").poppedText(.purple)
-            TextView(text:"soso", color:.blue)
-            /*
-                .fontWeight(.semibold)
-                .padding()
-                .foregroundStyle(Color.white)
-                .background(.purple.opacity(0.4))
-                .cornerRadius(20.0)
-                .shadow(color: .purple, radius: 5, x: 10.0, y:10.0)
-             */
-            
-            // modifier 可以给 Image 也加上泡泡效果
-            Image(systemName: "star").poppedText(.pink)
-            Image(systemName: "airplane").poppedText(.indigo)
-
+            ForEach(messages) { dataItem in
+                Text(dataItem.text).poppedText(dataItem.color)
+            }
         }
         .padding()
     }
