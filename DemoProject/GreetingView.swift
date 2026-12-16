@@ -67,35 +67,23 @@ struct TextView: View {
 
 
 struct GreetingView: View {
-    let messages: [DataItemModel] = [
-        .init(text: "Hello there!", color: .green),
-        .init(text: "Welcome to Swift Programming", color: .gray),
-        .init(text: "Are you ready to,", color: .yellow),
-        .init(text: "start exploring?", color: .red),
-        .init(text: "Boom", color: .purple),
-        .init(text: "soso", color: .blue)
-    ]
+
     var body: some View {
-        VStack(alignment: .leading) {
-            VStack(alignment: .leading, spacing:0) {
-                Text("Greetings")
-                    .font(.largeTitle)
-                    .fontWeight(.semibold)
-                Text("Exploring iOS Programming")
-                    .font(.headline)
-                    .fontWeight(.thin)
+        ZStack{
+            BackgroundView()
+            
+            VStack(alignment: .leading) {
+                TitleView()
+                
+                Spacer()
+                
+                MessageView()
+                
+                Spacer()
+                Spacer()
             }
-            
-            Spacer()
-            
-            ForEach(messages) { dataItem in
-                Text(dataItem.text).poppedText(dataItem.color)
-            }
-            
-            Spacer()
-            Spacer()
+            .padding()
         }
-        .padding()
     }
 }
 
