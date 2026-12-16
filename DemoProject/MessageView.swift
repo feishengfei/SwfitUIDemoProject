@@ -19,11 +19,12 @@ struct MessageView: View {
     ]
     
     var body: some View {
-        ForEach(messages) { dataItem in
-            // Text(dataItem.text).poppedText(dataItem.color)
-            TextView(text: dataItem.text, color: dataItem.color)
+        VStack(alignment: .leading) {
+            ForEach(messages) { dataItem in
+                // Text(dataItem.text).poppedText(dataItem.color)
+                TextView(text: dataItem.text, color: dataItem.color)
+            }
         }
-        
     }
 }
 
