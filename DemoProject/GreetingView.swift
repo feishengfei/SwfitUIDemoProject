@@ -74,4 +74,5 @@ struct GreetingView: View {
 
 #Preview {
     GreetingView()
+        .preferredColorScheme(.dark)
 }

@@ -28,6 +28,7 @@ struct TextView: View {
         Text(text)
             .fontWeight(.semibold)
             .padding()
+//            .foregroundStyle(.primary)
             .foregroundStyle(.white)
             .background(color.opacity(0.4))
             .cornerRadius(20)

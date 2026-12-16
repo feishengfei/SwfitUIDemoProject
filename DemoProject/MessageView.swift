@@ -10,12 +10,12 @@ import SwiftUI
 struct MessageView: View {
     
     let messages: [DataItemModel] = [
-        .init(text: "Hello there!", color: .green),
-        .init(text: "Welcome to Swift Programming", color: .gray),
-        .init(text: "Are you ready to,", color: .yellow),
-        .init(text: "start exploring?", color: .red),
-        .init(text: "Boom", color: .purple),
-        .init(text: "soso", color: .blue)
+        .init(text: "Hello there!", color: Color("myGreen")),
+        .init(text: "Welcome to Swift Programming", color: Color("myGray")),
+        .init(text: "Are you ready to,", color: Color("myYellow")),
+        .init(text: "start exploring?", color: Color("myRed")),
+        .init(text: "Boom", color: Color("myPurple")),
+        .init(text: "soso", color: Color("myBlue1"))
     ]
     
     var body: some View {
