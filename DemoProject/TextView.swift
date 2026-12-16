@@ -33,13 +33,15 @@ struct TextView: View {
             .cornerRadius(20)
             .shadow(color: color, radius: 5, x:10, y:10)
             .onTapGesture {
-                // Randomly change color
-                let candidates = colors.filter {$0 != color}
-                
-                guard let newColor = candidates.randomElement() else {
-                    return
+                withAnimation{
+                    // Randomly change color
+                    let candidates = colors.filter {$0 != color}
+                    
+                    guard let newColor = candidates.randomElement() else {
+                        return
+                    }
+                    color = newColor
                 }
-                color = newColor
             }
     }
 }
