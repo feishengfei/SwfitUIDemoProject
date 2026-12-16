@@ -19,6 +19,14 @@ struct TitleView: View {
         .yellow,
     ]
     
+    @State private var subtitle = "Exploring iOS Programming"
+    let subtitles = [
+        "Exploring iOS Programming",
+        "Learning how to bake",
+        "Programming recipes",
+        "A quest for knowledge",
+    ]
+    
     @State private var isRotated: Bool = false
     
     var angle: Angle {
@@ -29,15 +37,28 @@ struct TitleView: View {
         return AngularGradient.init(gradient: Gradient(colors: colorRing), center: .center, angle: .degrees(90))
     }
     
+    
+    
     var body: some View {
         HStack {
             VStack(alignment: .leading, spacing:0) {
                 Text("Greetings")
                     .font(.largeTitle)
                     .fontWeight(.semibold)
-                Text("Exploring iOS Programming")
+                Text(subtitle)
                     .font(.headline)
                     .fontWeight(.thin)
+            }
+            .onTapGesture {
+                withAnimation {
+                    // change subtitle
+                    let candidates = subtitles.filter {$0 != subtitle}
+                    
+                    guard let newSubtitle = candidates.randomElement() else {
+                        return
+                    }
+                    subtitle = newSubtitle
+                }
             }
             
             Spacer()
