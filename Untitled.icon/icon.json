@@ -1,0 +1,85 @@
+{
+  "fill" : {
+    "automatic-gradient" : "extended-srgb:0.00000,0.53333,1.00000,1.00000"
+  },
+  "groups" : [
+    {
+      "layers" : [
+        {
+          "blend-mode" : "normal",
+          "fill" : "automatic",
+          "glass" : true,
+          "hidden" : false,
+          "image-name" : "swift_1024p.png",
+          "name" : "swift_1024p",
+          "opacity" : 1,
+          "position" : {
+            "scale" : 0.48,
+            "translation-in-points" : [
+              -210,
+              -276
+            ]
+          }
+        },
+        {
+          "image-name" : "swift (4)_1024p.png",
+          "name" : "swift (4)_1024p",
+          "position" : {
+            "scale" : 0.5,
+            "translation-in-points" : [
+              254,
+              252
+            ]
+          }
+        },
+        {
+          "image-name" : "swift (3)_1024p.png",
+          "name" : "swift (3)_1024p",
+          "position" : {
+            "scale" : 0.38,
+            "translation-in-points" : [
+              254,
+              -251.74
+            ]
+          }
+        },
+        {
+          "image-name" : "swift (2)_1024p.png",
+          "name" : "swift (2)_1024p",
+          "position" : {
+            "scale" : 0.4,
+            "translation-in-points" : [
+              -268.48,
+              252
+            ]
+          }
+        },
+        {
+          "image-name" : "swift (1)_1024p.png",
+          "name" : "swift (1)_1024p",
+          "position" : {
+            "scale" : 0.84,
+            "translation-in-points" : [
+              0,
+              0
+            ]
+          }
+        }
+      ],
+      "shadow" : {
+        "kind" : "neutral",
+        "opacity" : 0.5
+      },
+      "translucency" : {
+        "enabled" : true,
+        "value" : 0.3
+      }
+    }
+  ],
+  "supported-platforms" : {
+    "circles" : [
+      "watchOS"
+    ],
+    "squares" : "shared"
+  }
+}
