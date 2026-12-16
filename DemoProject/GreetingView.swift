@@ -77,9 +77,23 @@ struct GreetingView: View {
     ]
     var body: some View {
         VStack(alignment: .leading) {
+            VStack(alignment: .leading, spacing:0) {
+                Text("Greetings")
+                    .font(.largeTitle)
+                    .fontWeight(.semibold)
+                Text("Exploring iOS Programming")
+                    .font(.headline)
+                    .fontWeight(.thin)
+            }
+            
+            Spacer()
+            
             ForEach(messages) { dataItem in
                 Text(dataItem.text).poppedText(dataItem.color)
             }
+            
+            Spacer()
+            Spacer()
         }
         .padding()
     }
