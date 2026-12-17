@@ -7,6 +7,24 @@
 
 import SwiftUI
 
+/// The main entry point for the DemoProject application.
+///
+/**
+ This `@main` struct conforms to the `App` protocol and defines the overall
+ application life cycle. The body property returns a scene hierarchy, in this
+ case a `WindowGroup` that presents the initial view to the user.
+ 
+ The current configuration displays the `GreetingView`. Other example views
+ such as `ContentView`, `StateDemoView`, and `StructuredConcurrencyView`
+ are commented out and can be swapped in by uncommenting the desired line.
+ 
+ The `DemoProjectApp` struct is automatically instantiated by the system
+ when the app launches, so no explicit initialization code is required.
+struct DemoProjectApp: App {
+    var body: some Scene { /* ... */ }
+}
+ */
+
 @main
 struct DemoProjectApp: App {
     var body: some Scene {
