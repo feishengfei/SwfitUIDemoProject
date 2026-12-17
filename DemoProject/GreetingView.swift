@@ -73,6 +73,9 @@ struct GreetingView: View {
 }
 
 #Preview {
-    GreetingView()
-        .preferredColorScheme(.dark)
+            GreetingView().environment(\.locale, Locale(identifier: "ko"))
+    /*
+            GreetingView().environment(\.locale, Locale(identifier: "en"))
+     */
 }
+     

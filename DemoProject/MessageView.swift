@@ -7,6 +7,20 @@
 
 import SwiftUI
 
+/// A SwiftUI view that displays a list of messages, each styled with a specific color.
+///
+/// The `MessageView` contains an array of `DataItemModel` instances, each representing
+/// a piece of text and its associated color. The view renders these messages in a vertical stack,
+/// preserving left alignment. Each message is rendered using the `TextView` component
+/// (or a custom view) which applies the provided color to the text.
+///
+/// Example usage:
+/// ```swift
+/// MessageView()
+/// ```
+///
+/// This view is primarily used for demo or instructional purposes, showcasing how
+/// multiple styled messages can be displayed in a simple, reusable component.
 struct MessageView: View {
     
     let messages: [DataItemModel] = [

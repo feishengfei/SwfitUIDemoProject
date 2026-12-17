@@ -142,7 +142,7 @@ struct ContentView: View {
             stack4.font(.largeTitle)
             stack5
             stack6
-            Label("Wellcome to SwiftUI", systemImage: "person.circle.fill").font(.largeTitle)
+            Label("Welcome to SwiftUI", systemImage: "person.circle.fill").font(.largeTitle)
             Label(title: {
                 Text("Welcome to SwiftUI")
             }, icon: {

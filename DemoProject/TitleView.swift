@@ -22,8 +22,8 @@ struct TitleView: View {
         .yellow,
     ]
     
-    @State private var subtitle = "Exploring iOS Programming"
-    let subtitles = [
+    @State private var subtitleKey: LocalizedStringKey = "Exploring iOS Programming"
+    let subtitles: [LocalizedStringKey] = [
         "Exploring iOS Programming",
         "Learning how to bake",
         "Programming recipes",
@@ -48,19 +48,19 @@ struct TitleView: View {
                 Text("Greetings")
                     .font(.largeTitle)
                     .fontWeight(.semibold)
-                Text(subtitle)
+                Text(subtitleKey)
                     .font(.headline)
                     .fontWeight(.thin)
             }
             .onTapGesture {
                 withAnimation {
                     // change subtitle
-                    let candidates = subtitles.filter {$0 != subtitle}
+                    let candidates = subtitles.filter {$0 != subtitleKey}
                     
-                    guard let newSubtitle = candidates.randomElement() else {
+                    guard let newKey = candidates.randomElement() else {
                         return
                     }
-                    subtitle = newSubtitle
+                    subtitleKey = newKey
                 }
             }
             
