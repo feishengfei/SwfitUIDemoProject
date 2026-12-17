@@ -25,6 +25,8 @@ struct DemoProjectApp: App {
 }
  */
 
+
+
 @main
 struct DemoProjectApp: App {
     var body: some Scene {
@@ -32,7 +34,7 @@ struct DemoProjectApp: App {
             // ContentView()
             // StateDemoView()
             // StructuredConcurrencyView()
-            GreetingView()
+            MainView()
         }
     }
 }
