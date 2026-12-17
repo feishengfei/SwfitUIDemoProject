@@ -7,15 +7,27 @@
 
 import SwiftUI
 
+// for iPhone
 // Portrait = Compact width, regular height
 // Landscape = Compact height, regular width
+
+// for iPad
+// Portrait|Landscape = regular width, regular height
 
 struct MainView: View {
     @Environment(\.horizontalSizeClass) private var hClass
     @Environment(\.verticalSizeClass) private var vClass
+    
+    var isPortraitPhone: Bool {
+        hClass == .compact && vClass == .regular
+    }
+    
+    var isPad: Bool {
+        hClass == .regular && vClass == .regular
+    }
 
     var body: some View {
-        if hClass == .compact && vClass == .regular {
+        if isPortraitPhone || isPad {
             GreetingView()
         } else {
             LandscapeGreetingView()

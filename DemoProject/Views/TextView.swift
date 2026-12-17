@@ -25,8 +25,21 @@ struct TextView: View {
         Color(red: 1.0, green: 215/255, blue: 0),
     ]
     
+    @Environment(\.horizontalSizeClass) private var hClass
+    @Environment(\.verticalSizeClass) private var vClass
+    
+    var isPad: Bool {
+        hClass == .regular && vClass == .regular
+    }
+    
+    var font: Font {
+        isPad ? .largeTitle : .body
+    }
+
+    
     var body: some View {
         Text(text)
+            .font(font)
             .fontWeight(.semibold)
             .padding()
 //            .foregroundStyle(.primary)
