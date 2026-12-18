@@ -6,6 +6,7 @@
 //
 
 import SwiftUI
+import TipKit
 
 /// The main entry point for the DemoProject application.
 ///
@@ -49,6 +50,22 @@ struct DemoProjectApp: App {
                 layoutDirectionString: $languageDirectionString)
             .environment(\.locale, Locale(identifier: language))
             .environment(\.layoutDirection, layoutDirection )
+            .task {
+                // unmask following line incase tips only show once
+                // try? Tips.resetDatastore()
+                
+                // Configure and load your tips at app launch.
+                do {
+                    try Tips.configure([
+                        .displayFrequency(.immediate),
+                        .datastoreLocation(.applicationDefault)
+                    ])
+                }
+                catch {
+                    // Handle TipKit errors
+                    print("Error initializing TipKit \(error.localizedDescription)")
+                }
+            }
         }
     }
 }
