@@ -1411,9 +1411,6 @@
         }
       }
     },
-    "Deutsch" : {
-
-    },
     "Do Something" : {
       "localizations" : {
         "ar" : {
@@ -1602,9 +1599,6 @@
         }
       }
     },
-    "English" : {
-
-    },
     "Enter user name" : {
       "localizations" : {
         "ar" : {
@@ -1698,9 +1692,6 @@
           }
         }
       }
-    },
-    "Español" : {
-
     },
     "Exploring iOS Programming" : {
       "localizations" : {
@@ -2078,9 +2069,6 @@
         }
       }
     },
-    "Français" : {
-
-    },
     "Goodby World" : {
       "localizations" : {
         "ar" : {
@@ -2268,9 +2256,6 @@
           }
         }
       }
-    },
-    "Hebrew" : {
-
     },
     "Hello" : {
       "localizations" : {
@@ -2930,9 +2915,6 @@
         }
       }
     },
-    "Italiano" : {
-
-    },
     "January" : {
       "localizations" : {
         "ar" : {
@@ -3402,9 +3384,6 @@
           }
         }
       }
-    },
-    "Português" : {
-
     },
     "Programming recipes" : {
       "localizations" : {
@@ -3876,9 +3855,6 @@
         }
       }
     },
-    "Svenska" : {
-
-    },
     "Viberate on ring" : {
       "localizations" : {
         "ar" : {
@@ -4348,24 +4324,6 @@
           }
         }
       }
-    },
-    "Русский" : {
-
-    },
-    "العربية" : {
-
-    },
-    "한국어" : {
-
-    },
-    "日本語" : {
-
-    },
-    "简体中文" : {
-
-    },
-    "繁体中文" : {
-
     }
   },
   "version" : "1.3"

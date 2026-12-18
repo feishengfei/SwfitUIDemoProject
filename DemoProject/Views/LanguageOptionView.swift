@@ -15,61 +15,89 @@ struct LanguageOptionView: View {
         Image(systemName: "gearshape.fill")
             .contextMenu {
                 
-                Button("English") {
+                Button {
                     language = "en"
                     layoutDirectionString = LEFT_TO_RIGHT
+                } label: {
+                    Text(verbatim: "English")
                 }
-                Button("简体中文") {
+                Button {
                     language = "zh-Hans"
                     layoutDirectionString = LEFT_TO_RIGHT
+                } label: {
+                    Text(verbatim: "简体中文")
                 }
-                Button("繁体中文") {
+                Button {
                     language = "zh-Hant"
                     layoutDirectionString = LEFT_TO_RIGHT
+                } label: {
+                    Text(verbatim: "繁体中文")
                 }
-                Button("日本語") {
+                Button {
                     language = "ja"
                     layoutDirectionString = LEFT_TO_RIGHT
+                } label: {
+                    Text(verbatim: "日本語")
                 }
-                Button("한국어") {
+                Button {
                     language = "ko"
                     layoutDirectionString = LEFT_TO_RIGHT
+                } label: {
+                    Text(verbatim: "한국어")
                 }
-                Button("Deutsch") {
+                Button {
                     language = "de"
                     layoutDirectionString = LEFT_TO_RIGHT
+                } label: {
+                    Text(verbatim: "Deutsch")
                 }
-                Button("Français") {
+                Button {
                     language = "fr"
                     layoutDirectionString = LEFT_TO_RIGHT
+                } label: {
+                    Text(verbatim: "Français")
                 }
-                Button("Español") {
+                Button {
                     language = "es"
                     layoutDirectionString = LEFT_TO_RIGHT
+                } label: {
+                    Text(verbatim: "Español")
                 }
-                Button("Italiano") {
+                Button {
                     language = "it"
                     layoutDirectionString = LEFT_TO_RIGHT
+                } label: {
+                    Text(verbatim: "Italiano")
                 }
-                Button("Português") {
+                Button {
                     language = "pt-BR"
                     layoutDirectionString = LEFT_TO_RIGHT
+                } label: {
+                    Text(verbatim: "Português")
                 }
-                Button("Русский") {
+                Button {
                     language = "ru"
                     layoutDirectionString = LEFT_TO_RIGHT
+                } label: {
+                    Text(verbatim: "Русский")
                 }
-                Button("Svenska") {
+                Button {
                     language = "sv"
                     layoutDirectionString = LEFT_TO_RIGHT
+                } label: {
+                    Text(verbatim: "Svenska")
                 }
-                Button("العربية") {
+                Button {
                     language = "ar"
                     layoutDirectionString = RIGHT_TO_LEFT
+                } label: {
+                    Text(verbatim: "العربية")
                 }
-                Button("Hebrew") {
+                Button {
                     language = "he"
                     layoutDirectionString = RIGHT_TO_LEFT
+                } label: {
+                    Text(verbatim: "Hebrew")
                 }
             }
     }
