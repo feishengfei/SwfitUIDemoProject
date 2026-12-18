@@ -29,11 +29,13 @@ struct DemoProjectApp: App {
 
 @main
 struct DemoProjectApp: App {
-    @State private var language: String = "en"
-    @State private var layoutDirectionString: String = LEFT_TO_RIGHT
-    
+    // @State private var language: String = "en"
+    // @State private var layoutDirectionString: String = LEFT_TO_RIGHT
+    @AppStorage("language") var language: String = "en"
+    @AppStorage("languageDirectionString") var languageDirectionString: String = LEFT_TO_RIGHT
+
     var layoutDirection: LayoutDirection {
-       layoutDirectionString == LEFT_TO_RIGHT ?
+       languageDirectionString == LEFT_TO_RIGHT ?
             .leftToRight : .rightToLeft
     }
     
@@ -44,7 +46,7 @@ struct DemoProjectApp: App {
             // StructuredConcurrencyView()
             MainView(
                 language: $language,
-                layoutDirectionString: $layoutDirectionString)
+                layoutDirectionString: $languageDirectionString)
             .environment(\.locale, Locale(identifier: language))
             .environment(\.layoutDirection, layoutDirection )
         }
