@@ -35,7 +35,7 @@ struct MainView: View {
                 GreetingView()
                     .toolbar(content: {
                         ToolbarItem(placement: .topBarTrailing) {
-                            LanguageOptionView(language: $language, layoutDirectionString: $layoutDirectionString)
+                            LanguageOptionTapView(language: $language, layoutDirectionString: $layoutDirectionString)
                         }
                     })
             }
@@ -44,7 +44,7 @@ struct MainView: View {
                 LandscapeGreetingView()
                     .toolbar(content: {
                         ToolbarItem(placement: .topBarTrailing) {
-                            LanguageOptionView(language: $language, layoutDirectionString: $layoutDirectionString)
+                            LanguageOptionTapView(language: $language, layoutDirectionString: $layoutDirectionString)
                         }
                     })
             }
