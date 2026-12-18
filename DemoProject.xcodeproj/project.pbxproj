@@ -8,12 +8,63 @@
 
 /* Begin PBXFileReference section */
 		DCC5249B30C4FA2300F1EC6B /* DemoProject.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DemoProject.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		DCD3C9FD30D52840008BDA1F /* Greeting-Mac.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Greeting-Mac.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		DCD3CA0A30D52A93008BDA1F /* Exceptions for "Shared" folder in "Greeting-Mac" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Assets.xcassets,
+				Constants.swift,
+				Localizable.xcstrings,
+				Model/DataItemModel.swift,
+				Tips/GreetingsTip.swift,
+				Views/BackgroundView.swift,
+				Views/ContentView.swift,
+				Views/GreetingTextView.swift,
+				Views/GreetingView.swift,
+				Views/LandscapeGreetingView.swift,
+				Views/LanguageOptionTapView.swift,
+				Views/LanguageOptionView.swift,
+				Views/MessageView.swift,
+				Views/RotatableCircleView.swift,
+				Views/TextView.swift,
+				Views/TitleView.swift,
+				Views/VerticalTitleView.swift,
+			);
+			target = DCD3C9FC30D52840008BDA1F /* Greeting-Mac */;
+		};
+		DCD3CA1C30D52C18008BDA1F /* Exceptions for "DemoProject" folder in "Greeting-Mac" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				StateDemoView.swift,
+				StructuredConcurrencyView.swift,
+			);
+			target = DCD3C9FC30D52840008BDA1F /* Greeting-Mac */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		DCC5249D30C4FA2300F1EC6B /* DemoProject */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				DCD3CA1C30D52C18008BDA1F /* Exceptions for "DemoProject" folder in "Greeting-Mac" target */,
+			);
 			path = DemoProject;
+			sourceTree = "<group>";
+		};
+		DCD3C9FE30D52840008BDA1F /* Greeting-Mac */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Greeting-Mac";
+			sourceTree = "<group>";
+		};
+		DCD3CA0830D528E7008BDA1F /* Shared */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				DCD3CA0A30D52A93008BDA1F /* Exceptions for "Shared" folder in "Greeting-Mac" target */,
+			);
+			path = Shared;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -24,13 +75,20 @@
 			files = (
 			);
 		};
+		DCD3C9FA30D52840008BDA1F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			files = (
+			);
+		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
 		DCC5249230C4FA2300F1EC6B = {
 			isa = PBXGroup;
 			children = (
+				DCD3CA0830D528E7008BDA1F /* Shared */,
 				DCC5249D30C4FA2300F1EC6B /* DemoProject */,
+				DCD3C9FE30D52840008BDA1F /* Greeting-Mac */,
 				DCC5249C30C4FA2300F1EC6B /* Products */,
 			);
 			sourceTree = "<group>";
@@ -39,6 +97,7 @@
 			isa = PBXGroup;
 			children = (
 				DCC5249B30C4FA2300F1EC6B /* DemoProject.app */,
+				DCD3C9FD30D52840008BDA1F /* Greeting-Mac.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -58,10 +117,29 @@
 			);
 			fileSystemSynchronizedGroups = (
 				DCC5249D30C4FA2300F1EC6B /* DemoProject */,
+				DCD3CA0830D528E7008BDA1F /* Shared */,
 			);
 			name = DemoProject;
 			productName = DemoProject;
 			productReference = DCC5249B30C4FA2300F1EC6B /* DemoProject.app */;
+			productType = "com.apple.product-type.application";
+		};
+		DCD3C9FC30D52840008BDA1F /* Greeting-Mac */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DCD3CA0530D52841008BDA1F /* Build configuration list for PBXNativeTarget "Greeting-Mac" */;
+			buildPhases = (
+				DCD3C9F930D52840008BDA1F /* Sources */,
+				DCD3C9FA30D52840008BDA1F /* Frameworks */,
+				DCD3C9FB30D52840008BDA1F /* Resources */,
+			);
+			buildRules = (
+			);
+			fileSystemSynchronizedGroups = (
+				DCD3C9FE30D52840008BDA1F /* Greeting-Mac */,
+			);
+			name = "Greeting-Mac";
+			productName = "Greeting-Mac";
+			productReference = DCD3C9FD30D52840008BDA1F /* Greeting-Mac.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -75,6 +153,9 @@
 				LastUpgradeCheck = 2700;
 				TargetAttributes = {
 					DCC5249A30C4FA2300F1EC6B = {
+						CreatedOnToolsVersion = 27.0;
+					};
+					DCD3C9FC30D52840008BDA1F = {
 						CreatedOnToolsVersion = 27.0;
 					};
 				};
@@ -108,6 +189,7 @@
 			projectRoot = "";
 			targets = (
 				DCC5249A30C4FA2300F1EC6B /* DemoProject */,
+				DCD3C9FC30D52840008BDA1F /* Greeting-Mac */,
 			);
 		};
 /* End PBXProject section */
@@ -118,10 +200,20 @@
 			files = (
 			);
 		};
+		DCD3C9FB30D52840008BDA1F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			files = (
+			);
+		};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		DCC5249730C4FA2300F1EC6B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			files = (
+			);
+		};
+		DCD3C9F930D52840008BDA1F /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			files = (
 			);
@@ -280,13 +372,14 @@
 				REGISTER_APP_GROUPS = YES;
 				SDKROOT = auto;
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2,7";
+				TARGETED_DEVICE_FAMILY = "1,2";
 				XROS_DEPLOYMENT_TARGET = 27.0;
 			};
 			name = Debug;
@@ -324,14 +417,83 @@
 				REGISTER_APP_GROUPS = YES;
 				SDKROOT = auto;
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2,7";
+				TARGETED_DEVICE_FAMILY = "1,2";
 				XROS_DEPLOYMENT_TARGET = 27.0;
+			};
+			name = Release;
+		};
+		DCD3CA0630D52841008BDA1F /* Debug configuration for PBXNativeTarget "Greeting-Mac" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 4VZGN38282;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 27.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.fsf.Greeting-Mac";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		DCD3CA0730D52841008BDA1F /* Release configuration for PBXNativeTarget "Greeting-Mac" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 4VZGN38282;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 27.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.fsf.Greeting-Mac";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
 			};
 			name = Release;
 		};
@@ -351,6 +513,14 @@
 			buildConfigurations = (
 				DCC524A730C4FA2500F1EC6B /* Debug configuration for PBXNativeTarget "DemoProject" */,
 				DCC524A830C4FA2500F1EC6B /* Release configuration for PBXNativeTarget "DemoProject" */,
+			);
+			defaultConfigurationName = Release;
+		};
+		DCD3CA0530D52841008BDA1F /* Build configuration list for PBXNativeTarget "Greeting-Mac" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DCD3CA0630D52841008BDA1F /* Debug configuration for PBXNativeTarget "Greeting-Mac" */,
+				DCD3CA0730D52841008BDA1F /* Release configuration for PBXNativeTarget "Greeting-Mac" */,
 			);
 			defaultConfigurationName = Release;
 		};

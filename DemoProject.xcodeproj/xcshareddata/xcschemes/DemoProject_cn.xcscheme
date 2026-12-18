@@ -17,6 +17,7 @@
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "DCC5249A30C4FA2300F1EC6B"
                BuildableName = "DemoProject.app"
+               BlueprintName = "DemoProject"
                ReferencedContainer = "container:DemoProject.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
@@ -47,6 +48,7 @@
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "DCC5249A30C4FA2300F1EC6B"
             BuildableName = "DemoProject.app"
+            BlueprintName = "DemoProject"
             ReferencedContainer = "container:DemoProject.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
@@ -63,6 +65,7 @@
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "DCC5249A30C4FA2300F1EC6B"
             BuildableName = "DemoProject.app"
+            BlueprintName = "DemoProject"
             ReferencedContainer = "container:DemoProject.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>

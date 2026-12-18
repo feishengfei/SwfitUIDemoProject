@@ -74,7 +74,7 @@ struct StateDemoView: View {
                     Text(colornames[color]).foregroundColor(colors[color])
                 }
             }
-            .pickerStyle(.wheel)
+            .pickerStyle(.menu)
             .padding()
             
             Spacer()

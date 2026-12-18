@@ -23,9 +23,17 @@ struct GreetingTextView: View {
             Text("Greetings")
                 .font(.largeTitle)
                 .fontWeight(.semibold)
+            #if os(macOS)
+            Text(subtitleKey)
+                .font(.largeTitle)
+                .bold()
+            Text(verbatim: "MAC APP")
+            #elseif os(iOS)
             Text(subtitleKey)
                 .font(.headline)
                 .fontWeight(.thin)
+            Text(verbatim: "iOS APP")
+            #endif
         }
         .onTapGesture {
             withAnimation {
