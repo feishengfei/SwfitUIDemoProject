@@ -25,16 +25,35 @@ struct MainView: View {
     var isPad: Bool {
         hClass == .regular && vClass == .regular
     }
+    
+    @Binding var language: String
+    @Binding var layoutDirectionString: String
 
     var body: some View {
         if isPortraitPhone || isPad {
-            GreetingView()
+            NavigationStack {
+                GreetingView()
+                    .toolbar(content: {
+                        ToolbarItem(placement: .topBarTrailing) {
+                            LanguageOptionView(language: $language, layoutDirectionString: $layoutDirectionString)
+                        }
+                    })
+            }
         } else {
-            LandscapeGreetingView()
+            NavigationStack {
+                LandscapeGreetingView()
+                    .toolbar(content: {
+                        ToolbarItem(placement: .topBarTrailing) {
+                            LanguageOptionView(language: $language, layoutDirectionString: $layoutDirectionString)
+                        }
+                    })
+            }
         }
     }
 }
 
 #Preview {
-    MainView()
+    MainView(
+        language: .constant("en"),
+        layoutDirectionString: .constant(LEFT_TO_RIGHT))
 }

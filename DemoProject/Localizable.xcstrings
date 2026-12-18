@@ -1,4330 +1,4372 @@
 {
-  "sourceLanguage": "en",
-  "strings": {
-    "$200": {
-      "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "٢٠٠ $"
+  "sourceLanguage" : "en",
+  "strings" : {
+    "$200" : {
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "٢٠٠ $"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "200 $"
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "200 $"
           }
         },
-        "en-AU": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "$200"
+        "en-AU" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "$200"
           }
         },
-        "en-GB": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "£200"
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "£200"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "$200"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "$200"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "200 $"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "200 $"
           }
         },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "200 $"
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "₪200"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "200ドル"
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "200 $"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "$200"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "200ドル"
           }
         },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "US$ 200"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "$200"
           }
         },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "200 $"
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "US$ 200"
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "200 kr"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "200 $"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "200 元"
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "200 kr"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "$200"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "200 元"
           }
         },
-        "he": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "₪200"
-          }
-        }
-      }
-    },
-    "$1000": {
-      "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "١٠٠٠ $"
-          }
-        },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "1.000 $"
-          }
-        },
-        "en-AU": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "$1,000"
-          }
-        },
-        "en-GB": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "£1000"
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "$1000"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "1 000 $"
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "1.000 $"
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "1,000円"
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "$1,000"
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "R$ 1.000"
-          }
-        },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "1000 $"
-          }
-        },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "1 000 kr"
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "$1000"
-          }
-        },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "$1,000"
-          }
-        },
-        "he": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "₪1,000"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "$200"
           }
         }
       }
     },
-    "$3000": {
-      "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "٣٠٠٠ $"
+    "$1000" : {
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "١٠٠٠ $"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "3.000 $"
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1.000 $"
           }
         },
-        "en-AU": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "$3,000"
+        "en-AU" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "$1,000"
           }
         },
-        "en-GB": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "£3,000"
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "£1000"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "$3 000"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "$1000"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "3 000 $"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1 000 $"
           }
         },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "$3.000"
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "₪1,000"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "3,000円"
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1.000 $"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "$3,000"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1,000円"
           }
         },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "R$ 3.000"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "$1,000"
           }
         },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "3000 $"
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "R$ 1.000"
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "3 000 kr"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1000 $"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "3000元"
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1 000 kr"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "$3,000"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "$1000"
           }
         },
-        "he": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "₪3,000"
-          }
-        }
-      }
-    },
-    "A List Item": {
-      "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "عنصر القائمة"
-          }
-        },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Listenelement"
-          }
-        },
-        "en-AU": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "List item"
-          }
-        },
-        "en-GB": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "List item"
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Elemento de lista"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Un élément de liste"
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Elemento elenco"
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "リスト項目"
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "항목"
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Item da lista"
-          }
-        },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Элемент списка"
-          }
-        },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Objekt i listan"
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "列表项"
-          }
-        },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "列表項目"
-          }
-        },
-        "he": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "פריט רשימה"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "$1,000"
           }
         }
       }
     },
-    "A quest for knowledge": {
-      "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "رحلة بحث عن المعرفة"
+    "$3000" : {
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "٣٠٠٠ $"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ein Streben nach Wissen"
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "3.000 $"
           }
         },
-        "en-AU": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "A quest for knowledge"
+        "en-AU" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "$3,000"
           }
         },
-        "en-GB": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "A quest for knowledge"
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "£3,000"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Búsqueda de conocimiento"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "$3 000"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Une quête de savoir"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "3 000 $"
           }
         },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Alla ricerca della conoscenza"
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "₪3,000"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "知識への探求"
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "$3.000"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "지식 탐구"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "3,000円"
           }
         },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Busca por conhecimento"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "$3,000"
           }
         },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Поиск знаний"
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "R$ 3.000"
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "En kunskapsresa"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "3000 $"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "知识探索"
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "3 000 kr"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "知識探索"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "3000元"
           }
         },
-        "he": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "חיפוש ידע"
-          }
-        }
-      }
-    },
-    "A Second List Item": {
-      "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "عنصر قائمة ثانٍ"
-          }
-        },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ein zweiter Listeneintrag"
-          }
-        },
-        "en-AU": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Another list item"
-          }
-        },
-        "en-GB": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "A second list item"
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Otro elemento de la lista"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Un deuxième élément de liste"
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Secondo elemento dell'elenco"
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "2番目のリスト項目"
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "두 번째 항목"
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Segundo item da lista"
-          }
-        },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Второй элемент списка"
-          }
-        },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "En andra listobjektet"
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "第二个列表项"
-          }
-        },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "第二個項目"
-          }
-        },
-        "he": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "פריט רשימה שני"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "$3,000"
           }
         }
       }
     },
-    "A Third List Item": {
-      "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "عنصر القائمة الثالث"
+    "A List Item" : {
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "عنصر القائمة"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ein drittes Element der Liste"
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Listenelement"
           }
         },
-        "en-AU": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Third list item"
+        "en-AU" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "List item"
           }
         },
-        "en-GB": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "A third list item"
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "List item"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Elemento de lista tres"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Elemento de lista"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Un troisième élément de liste"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Un élément de liste"
           }
         },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Terzo elemento dell'elenco"
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "פריט רשימה"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "サードリストアイテム"
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Elemento elenco"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "세 번째 항목"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "リスト項目"
           }
         },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Um terceiro item da lista"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "항목"
           }
         },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Третий элемент списка"
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Item da lista"
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Tredje objektet i listan"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Элемент списка"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "第三个列表项"
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Objekt i listan"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "第三個項目"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "列表项"
           }
         },
-        "he": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "פריט רשימה שלישי"
-          }
-        }
-      }
-    },
-    "airplane": {
-      "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "طائرة"
-          }
-        },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Flugzeug"
-          }
-        },
-        "en-AU": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "aeroplane"
-          }
-        },
-        "en-GB": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "aeroplane"
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Avión"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Avion"
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Aereo"
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "飛行機"
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "비행기"
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "avião"
-          }
-        },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Самолет"
-          }
-        },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Flygplan"
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "飞机"
-          }
-        },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "飛機"
-          }
-        },
-        "he": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "מטוס"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "列表項目"
           }
         }
       }
     },
-    "airpods": {
-      "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "إيربودز"
+    "A quest for knowledge" : {
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "رحلة بحث عن المعرفة"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "AirPods"
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ein Streben nach Wissen"
           }
         },
-        "en-AU": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "AirPods"
+        "en-AU" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A quest for knowledge"
           }
         },
-        "en-GB": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "AirPods"
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A quest for knowledge"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "AirPods"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Búsqueda de conocimiento"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "AirPods"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Une quête de savoir"
           }
         },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "AirPods"
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "חיפוש ידע"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "AirPods"
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alla ricerca della conoscenza"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "에어팟"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "知識への探求"
           }
         },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "AirPods"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "지식 탐구"
           }
         },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "AirPods"
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Busca por conhecimento"
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "AirPods"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Поиск знаний"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "AirPods"
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "En kunskapsresa"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "AirPods"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "知识探索"
           }
         },
-        "he": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "איירפודס"
-          }
-        }
-      }
-    },
-    "Are you ready to,": {
-      "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "هل أنت مستعد لـ،"
-          }
-        },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sind Sie bereit?"
-          }
-        },
-        "en-AU": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ready to,"
-          }
-        },
-        "en-GB": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Are you ready to,"
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "¿Estás listo para?"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Êtes-vous prêt à"
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sei pronto a"
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "準備はよろしいですか？"
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "준비되셨나요?"
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Pronto para"
-          }
-        },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Готовы?"
-          }
-        },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Är du redo att"
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "准备好了吗"
-          }
-        },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "準備好了嗎"
-          }
-        },
-        "he": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "האם אתה מוכן?"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "知識探索"
           }
         }
       }
     },
-    "Boom": {
-      "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "بوم"
+    "A Second List Item" : {
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "عنصر قائمة ثانٍ"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Bumms"
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ein zweiter Listeneintrag"
           }
         },
-        "en-AU": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Boom"
+        "en-AU" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Another list item"
           }
         },
-        "en-GB": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Bang"
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A second list item"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "¡Pum!"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Otro elemento de la lista"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Boum"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Un deuxième élément de liste"
           }
         },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Boom"
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "פריט רשימה שני"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "ブーム"
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Secondo elemento dell'elenco"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "펑"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "2番目のリスト項目"
           }
         },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Pum"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "두 번째 항목"
           }
         },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Бум"
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Segundo item da lista"
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Boom"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Второй элемент списка"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "砰"
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "En andra listobjektet"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "轟"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "第二个列表项"
           }
         },
-        "he": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "בום"
-          }
-        }
-      }
-    },
-    "Car Image": {
-      "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "صورة السيارة"
-          }
-        },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Auto-Bild"
-          }
-        },
-        "en-AU": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Car Image"
-          }
-        },
-        "en-GB": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Car Image"
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Imagen del coche"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Photo"
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Immagine auto"
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "車の画像"
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "차량 이미지"
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Imagem do carro"
-          }
-        },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Изображение автомобиля"
-          }
-        },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Biltillfälle"
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "汽车图片"
-          }
-        },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "車輛圖片"
-          }
-        },
-        "he": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "תמונת רכב"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "第二個項目"
           }
         }
       }
     },
-    "click me": {
-      "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "اضغط هنا"
+    "A Third List Item" : {
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "عنصر القائمة الثالث"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Hier klicken"
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ein drittes Element der Liste"
           }
         },
-        "en-AU": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Click me"
+        "en-AU" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Third list item"
           }
         },
-        "en-GB": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Click me"
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A third list item"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Haga clic aquí"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Elemento de lista tres"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Cliquez-moi"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Un troisième élément de liste"
           }
         },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Clicca qui"
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "פריט רשימה שלישי"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "クリック"
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Terzo elemento dell'elenco"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "클릭"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "サードリストアイテム"
           }
         },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "clique aqui"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "세 번째 항목"
           }
         },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Нажмите здесь"
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Um terceiro item da lista"
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Klicka här"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Третий элемент списка"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "点击我"
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tredje objektet i listan"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "點我"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "第三个列表项"
           }
         },
-        "he": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "לחץ כאן"
-          }
-        }
-      }
-    },
-    "Color": {
-      "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "اللون"
-          }
-        },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Farbe"
-          }
-        },
-        "en-AU": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Colour"
-          }
-        },
-        "en-GB": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Colour"
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Color"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Couleur"
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Colore"
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "色"
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "색상"
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Cor"
-          }
-        },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Цвет"
-          }
-        },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Färg"
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "颜色"
-          }
-        },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "顏色"
-          }
-        },
-        "he": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "צבע"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "第三個項目"
           }
         }
       }
     },
-    "command": {
-      "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "الأمر"
+    "airplane" : {
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "طائرة"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Befehl"
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Flugzeug"
           }
         },
-        "en-AU": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "command"
+        "en-AU" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "aeroplane"
           }
         },
-        "en-GB": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "command"
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "aeroplane"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "comando"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Avión"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Commande"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Avion"
           }
         },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Comando"
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "מטוס"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "コマンド"
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aereo"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "명령어"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "飛行機"
           }
         },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "comando"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "비행기"
           }
         },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Команда"
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "avião"
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "kommando"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Самолет"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "命令"
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Flygplan"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "指令"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "飞机"
           }
         },
-        "he": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "פקודה"
-          }
-        }
-      }
-    },
-    "Do Something": {
-      "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "افعل شيئًا"
-          }
-        },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Etwas tun"
-          }
-        },
-        "en-AU": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Do something"
-          }
-        },
-        "en-GB": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Do something"
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Hacer algo"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Faire quelque chose"
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Fare qualcosa"
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "何かする"
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "실행"
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Fazer algo"
-          }
-        },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Сделать что-нибудь"
-          }
-        },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Gör något"
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "执行操作"
-          }
-        },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "執行操作"
-          }
-        },
-        "he": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "בצע פעולה"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "飛機"
           }
         }
       }
     },
-    "Enable Wi-Fi": {
-      "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "تفعيل الواي فاي"
+    "airpods" : {
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إيربودز"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "WLAN aktivieren"
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AirPods"
           }
         },
-        "en-AU": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Enable Wi-Fi"
+        "en-AU" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AirPods"
           }
         },
-        "en-GB": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Turn on Wi-Fi"
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AirPods"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Activar Wi-Fi"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AirPods"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Activer le Wi-Fi"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AirPods"
           }
         },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Attiva Wi-Fi"
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "איירפודס"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Wi-Fiをオンにする"
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AirPods"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Wi-Fi 켜기"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AirPods"
           }
         },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ativar Wi-Fi"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "에어팟"
           }
         },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Включить Wi-Fi"
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AirPods"
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Aktivera Wi-Fi"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AirPods"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "开启 Wi-Fi"
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AirPods"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "開啟 Wi-Fi"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AirPods"
           }
         },
-        "he": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "הפעל Wi-Fi"
-          }
-        }
-      }
-    },
-    "Enter user name": {
-      "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "أدخل اسم المستخدم"
-          }
-        },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Benutzername eingeben"
-          }
-        },
-        "en-AU": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Enter username"
-          }
-        },
-        "en-GB": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Enter username"
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Nombre de usuario"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Nom d'utilisateur"
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Nome utente"
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "ユーザー名を入力"
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "사용자 이름"
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Nome de usuário"
-          }
-        },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Имя пользователя"
-          }
-        },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Användarnamn"
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "用户名"
-          }
-        },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "使用者名稱"
-          }
-        },
-        "he": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "הזן שם משתמש"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AirPods"
           }
         }
       }
     },
-    "Exploring iOS Programming": {
-      "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "استكشاف برمجة نظام التشغيل iOS"
+    "Are you ready to," : {
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "هل أنت مستعد لـ،"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "iOS Programmierung erkunden"
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sind Sie bereit?"
           }
         },
-        "en-AU": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Exploring iOS Programming"
+        "en-AU" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ready to,"
           }
         },
-        "en-GB": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Exploring iOS Programming"
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Are you ready to,"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Explorando la programación en iOS"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "¿Estás listo para?"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Explorer la programmation iOS"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Êtes-vous prêt à"
           }
         },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Esplorare la programmazione iOS"
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "האם אתה מוכן?"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "iOS プログラミングの学習"
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sei pronto a"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "iOS 프로그래밍 알아보기"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "準備はよろしいですか？"
           }
         },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Explorando Programação em iOS"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "준비되셨나요?"
           }
         },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Изучение программирования под iOS"
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pronto para"
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Utforska iOS-programmering"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Готовы?"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "探索 iOS 编程"
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Är du redo att"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "探索 iOS 開發"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "准备好了吗"
           }
         },
-        "he": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "חקירת פיתוח ב-iOS"
-          }
-        }
-      }
-    },
-    "February": {
-      "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "فبراير"
-          }
-        },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Februar"
-          }
-        },
-        "en-AU": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "February"
-          }
-        },
-        "en-GB": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "February"
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Febrero"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Février"
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Febbraio"
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "2月"
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "2월"
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Fevereiro"
-          }
-        },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Февраль"
-          }
-        },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Februari"
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "二月"
-          }
-        },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "二月"
-          }
-        },
-        "he": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "פברואר"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "準備好了嗎"
           }
         }
       }
     },
-    "Financial Results": {
-      "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "النتائج المالية"
+    "Boom" : {
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "بوم"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Finanzergebnisse"
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bumms"
           }
         },
-        "en-AU": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Financial Results"
+        "en-AU" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Boom"
           }
         },
-        "en-GB": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Financial Results"
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bang"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Resultados financieros"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "¡Pum!"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Résultats financiers"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Boum"
           }
         },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Risultati finanziari"
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "בום"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "財務実績"
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Boom"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "재무 결과"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ブーム"
           }
         },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Resultados financeiros"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "펑"
           }
         },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Финансовые результаты"
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pum"
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ekonomiska resultat"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Бум"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "财务业绩"
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Boom"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "財務業績"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "砰"
           }
         },
-        "he": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "תוצאות פיננסיות"
-          }
-        }
-      }
-    },
-    "Flight               times:": {
-      "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "مواعيد الرحلات"
-          }
-        },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Flugzeiten:"
-          }
-        },
-        "en-AU": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Flight times:"
-          }
-        },
-        "en-GB": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Flight times:"
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Horarios de vuelo:"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Heures de vol :"
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Orari dei voli:"
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "フライト時刻："
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "항공편 시간:"
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Horários de voo:"
-          }
-        },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Время вылета:"
-          }
-        },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Avgångstider:"
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "航班时间："
-          }
-        },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "航班時間："
-          }
-        },
-        "he": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "שעות הטיסה:"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "轟"
           }
         }
       }
     },
-    "Goodby World": {
-      "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "وداعاً يا عالم"
+    "Car Image" : {
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "صورة السيارة"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Auf Wiedersehen Welt"
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Auto-Bild"
           }
         },
-        "en-AU": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Goodbye World"
+        "en-AU" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Car Image"
           }
         },
-        "en-GB": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Goodbye World"
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Car Image"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Adiós mundo"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Imagen del coche"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Au revoir monde"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Photo"
           }
         },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Arrivederci Mondo"
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "תמונת רכב"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "さようなら世界"
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Immagine auto"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "작별합니다"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "車の画像"
           }
         },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Adeus Mundo"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "차량 이미지"
           }
         },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "До свидания, мир"
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Imagem do carro"
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Adjö värld"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Изображение автомобиля"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "再见世界"
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Biltillfälle"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "再見世界"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "汽车图片"
           }
         },
-        "he": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "להתראות עולם"
-          }
-        }
-      }
-    },
-    "Greetings": {
-      "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "مرحباً"
-          }
-        },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Hallo"
-          }
-        },
-        "en-AU": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "G'day"
-          }
-        },
-        "en-GB": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Hello"
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Hola"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Bonjour"
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ciao"
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "こんにちは"
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "안녕하세요"
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Olá"
-          }
-        },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Приветствие"
-          }
-        },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Hej"
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "你好"
-          }
-        },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "您好"
-          }
-        },
-        "he": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "שלום"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "車輛圖片"
           }
         }
       }
     },
-    "Hello": {
-      "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "مرحباً"
+    "click me" : {
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "اضغط هنا"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Hallo"
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hier klicken"
           }
         },
-        "en-AU": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "G'day"
+        "en-AU" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Click me"
           }
         },
-        "en-GB": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Hello"
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Click me"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Hola"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Haga clic aquí"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Bonjour"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cliquez-moi"
           }
         },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ciao"
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "לחץ כאן"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "こんにちは"
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clicca qui"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "안녕하세요"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "クリック"
           }
         },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Olá"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "클릭"
           }
         },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Привет"
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "clique aqui"
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Hej"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Нажмите здесь"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "你好"
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klicka här"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "您好"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "点击我"
           }
         },
-        "he": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "שלום"
-          }
-        }
-      }
-    },
-    "Hello there!": {
-      "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "أهلاً بك!"
-          }
-        },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Hallo!"
-          }
-        },
-        "en-AU": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "G'day!"
-          }
-        },
-        "en-GB": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Hello there!"
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Hola"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Bonjour !"
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ciao!"
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "こんにちは！"
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "안녕하세요!"
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Olá!"
-          }
-        },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Здравствуйте!"
-          }
-        },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Hej där!"
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "你好"
-          }
-        },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "您好"
-          }
-        },
-        "he": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "שלום!"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "點我"
           }
         }
       }
     },
-    "Hello World, how are you?": {
-      "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "مرحباً بالعالم، كيف حالك؟"
+    "Color" : {
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "اللون"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Hallo Welt, wie geht es dir?"
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Farbe"
           }
         },
-        "en-AU": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "G'day world, how ya goin'?"
+        "en-AU" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Colour"
           }
         },
-        "en-GB": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Hello World, how are you?"
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Colour"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Hola Mundo, ¿cómo estás?"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Color"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Bonjour le monde, comment allez-vous ?"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couleur"
           }
         },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ciao mondo, come stai?"
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "צבע"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "こんにちは、お元気ですか？"
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Colore"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "안녕하세요, 어떻게 지내세요?"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "色"
           }
         },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Olá Mundo, como você está?"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "색상"
           }
         },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Привет, мир! Как дела?"
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cor"
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Hej världen, hur mår du?"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Цвет"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "你好世界 你好吗"
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Färg"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "你好世界 你好嗎"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "颜色"
           }
         },
-        "he": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "שלום עולם, מה שלומך?"
-          }
-        }
-      }
-    },
-    "Hello World, how are You?": {
-      "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "مرحباً بالعالم، كيف حالك؟"
-          }
-        },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Hallo Welt, wie geht es dir?"
-          }
-        },
-        "en-AU": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "G'day world, how are ya?"
-          }
-        },
-        "en-GB": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Hello World, how are you?"
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Hola Mundo, ¿cómo estás?"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Bonjour le monde, comment allez-vous ?"
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ciao mondo, come stai?"
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "こんにちは世界、お元気ですか？"
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "안녕하세요, 어떻게 지내세요?"
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Olá Mundo, como você está?"
-          }
-        },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Привет, мир! Как дела?"
-          }
-        },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Hej världen, hur mår du?"
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "你好世界 你好吗"
-          }
-        },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "你好世界 你好嗎"
-          }
-        },
-        "he": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "שלום עולם, מה שלומך?"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "顏色"
           }
         }
       }
     },
-    "Hello, world": {
-      "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "مرحباً، عالم"
+    "command" : {
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الأمر"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Hallo Welt"
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Befehl"
           }
         },
-        "en-AU": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "G'day, world"
+        "en-AU" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "command"
           }
         },
-        "en-GB": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Hello, world"
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "command"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Hola mundo"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "comando"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Bonjour le monde"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Commande"
           }
         },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ciao mondo"
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "פקודה"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "こんにちは、世界"
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Comando"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "안녕하세요, 세상"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "コマンド"
           }
         },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Olá, mundo"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "명령어"
           }
         },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Привет, мир"
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "comando"
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Hej, världen"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Команда"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "你好世界"
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "kommando"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "你好世界"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "命令"
           }
         },
-        "he": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "שלום עולם"
-          }
-        }
-      }
-    },
-    "Hello, World!": {
-      "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "أهلاً بالعالم!"
-          }
-        },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Hallo Welt!"
-          }
-        },
-        "en-AU": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "G'day, world!"
-          }
-        },
-        "en-GB": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Hello, World!"
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Hola, mundo"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Bonjour, le monde !"
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ciao, mondo!"
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "こんにちは、世界！"
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "안녕하세요, 세상!"
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Olá, Mundo!"
-          }
-        },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Привет, мир!"
-          }
-        },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Hej, världen!"
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "你好世界"
-          }
-        },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "哈囉，世界！"
-          }
-        },
-        "he": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "שלום עולם!"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "指令"
           }
         }
       }
     },
-    "HStack": {
-      "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "تجميع أفقي"
+    "Deutsch" : {
+
+    },
+    "Do Something" : {
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "افعل شيئًا"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "HStack"
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Etwas tun"
           }
         },
-        "en-AU": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "HStack"
+        "en-AU" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Do something"
           }
         },
-        "en-GB": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "HStack"
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Do something"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "HStack"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hacer algo"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "HStack"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Faire quelque chose"
           }
         },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "HStack"
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "בצע פעולה"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "水平スタック"
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fare qualcosa"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "수평 스택"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "何かする"
           }
         },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "HStack"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "실행"
           }
         },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Горизонтальный стек"
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fazer algo"
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Horisontell stapel"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сделать что-нибудь"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "水平堆栈"
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gör något"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "水平堆疊"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "执行操作"
           }
         },
-        "he": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "שורת מכלול"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "執行操作"
           }
         }
       }
     },
-    "January": {
-      "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "يناير"
+    "Enable Wi-Fi" : {
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تفعيل الواي فاي"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Januar"
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "WLAN aktivieren"
           }
         },
-        "en-AU": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "January"
+        "en-AU" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enable Wi-Fi"
           }
         },
-        "en-GB": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "January"
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Turn on Wi-Fi"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Enero"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Activar Wi-Fi"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Janvier"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Activer le Wi-Fi"
           }
         },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Gennaio"
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "הפעל Wi-Fi"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "1月"
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Attiva Wi-Fi"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "1월"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wi-Fiをオンにする"
           }
         },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Janeiro"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wi-Fi 켜기"
           }
         },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Январь"
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ativar Wi-Fi"
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Januari"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Включить Wi-Fi"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "一月"
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aktivera Wi-Fi"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "一月"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "开启 Wi-Fi"
           }
         },
-        "he": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "ינואר"
-          }
-        }
-      }
-    },
-    "Label": {
-      "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "التسمية"
-          }
-        },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Beschriftung"
-          }
-        },
-        "en-AU": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Label"
-          }
-        },
-        "en-GB": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Label"
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Etiqueta"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Libellé"
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Etichetta"
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "ラベル"
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "레이블"
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Rótulo"
-          }
-        },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Метка"
-          }
-        },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Etikett"
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "标签"
-          }
-        },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "標籤"
-          }
-        },
-        "he": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "תווית"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "開啟 Wi-Fi"
           }
         }
       }
     },
-    "Learning how to bake": {
-      "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "تعلم الخبز"
+    "English" : {
+
+    },
+    "Enter user name" : {
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "أدخل اسم المستخدم"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Backen lernen"
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Benutzername eingeben"
           }
         },
-        "en-AU": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Learn to bake"
+        "en-AU" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enter username"
           }
         },
-        "en-GB": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Learning to bake"
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enter username"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Aprender a hornear"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nombre de usuario"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Apprendre à faire du pain"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nom d'utilisateur"
           }
         },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Imparare a cucinare in forno"
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "הזן שם משתמש"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "お菓子作りの方法を学ぶ"
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nome utente"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "베이킹 배우기"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ユーザー名を入力"
           }
         },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Aprender a assar"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "사용자 이름"
           }
         },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Изучение выпечки"
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nome de usuário"
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Lär dig baka"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Имя пользователя"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "学习烘焙"
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Användarnamn"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "學習烘焙"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "用户名"
           }
         },
-        "he": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "ללמוד לאפות"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "使用者名稱"
           }
         }
       }
     },
-    "London": {
-      "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "لندن"
+    "Español" : {
+
+    },
+    "Exploring iOS Programming" : {
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "استكشاف برمجة نظام التشغيل iOS"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "London"
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iOS Programmierung erkunden"
           }
         },
-        "en-AU": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "London"
+        "en-AU" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Exploring iOS Programming"
           }
         },
-        "en-GB": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "London"
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Exploring iOS Programming"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Londres"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Explorando la programación en iOS"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Londres"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Explorer la programmation iOS"
           }
         },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Londra"
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "חקירת פיתוח ב-iOS"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "ロンドン"
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Esplorare la programmazione iOS"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "런던"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iOS プログラミングの学習"
           }
         },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Londres"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iOS 프로그래밍 알아보기"
           }
         },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Лондон"
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Explorando Programação em iOS"
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "London"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Изучение программирования под iOS"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "伦敦"
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Utforska iOS-programmering"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "倫敦"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "探索 iOS 编程"
           }
         },
-        "he": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "לונדון"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "探索 iOS 開發"
           }
         }
       }
     },
-    "March": {
-      "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "مارس"
+    "February" : {
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "فبراير"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "März"
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Februar"
           }
         },
-        "en-AU": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "March"
+        "en-AU" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "February"
           }
         },
-        "en-GB": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "March"
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "February"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Marzo"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Febrero"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mars"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Février"
           }
         },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Marzo"
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "פברואר"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "三月"
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Febbraio"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "3월"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "2月"
           }
         },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Março"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "2월"
           }
         },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Март"
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fevereiro"
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mars"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Февраль"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "三月"
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Februari"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "三月"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "二月"
           }
         },
-        "he": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "מרץ"
-          }
-        }
-      }
-    },
-    "Programming recipes": {
-      "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "وصفات البرمجة"
-          }
-        },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Programmierrezepte"
-          }
-        },
-        "en-AU": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Coding recipes"
-          }
-        },
-        "en-GB": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Programming recipes"
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Recetas de programación"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Recettes de programmation"
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ricette di programmazione"
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "プログラミングレシピ"
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "프로그래밍 레시피"
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Receitas de programação"
-          }
-        },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Рецепты программирования"
-          }
-        },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Programmeringsrecept"
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "编程食谱"
-          }
-        },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "程式食譜"
-          }
-        },
-        "he": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "מתכונים לתכנות"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "二月"
           }
         }
       }
     },
-    "Q1 Sales": {
-      "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "مبيعات الربع الأول"
+    "Financial Results" : {
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "النتائج المالية"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Umsatz Q1"
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Finanzergebnisse"
           }
         },
-        "en-AU": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Q1 Sales"
+        "en-AU" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Financial Results"
           }
         },
-        "en-GB": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Q1 Sales"
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Financial Results"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ventas"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Resultados financieros"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ventes T1"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Résultats financiers"
           }
         },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Vendite Q1"
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "תוצאות פיננסיות"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "第１四半期売上高"
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Risultati finanziari"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "판매 실적"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "財務実績"
           }
         },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Vendas T1"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "재무 결과"
           }
         },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Продажи за 1 квартал"
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Resultados financeiros"
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Försäljning Q1"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Финансовые результаты"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Q1销售额"
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ekonomiska resultat"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Q1銷售一覽"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "财务业绩"
           }
         },
-        "he": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "מכירות רבעון 1"
-          }
-        }
-      }
-    },
-    "Sample Text": {
-      "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "نص نموذجي"
-          }
-        },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Beispieltext"
-          }
-        },
-        "en-AU": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Settings"
-          }
-        },
-        "en-GB": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sample Text"
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Texto de ejemplo"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Exemple de texte"
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Esempio"
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "サンプルテキスト"
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "샘플 텍스트"
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Exemplo"
-          }
-        },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Образец текста"
-          }
-        },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Exempeltext"
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "样本文本"
-          }
-        },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "範例文字"
-          }
-        },
-        "he": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "טקסט לדוגמה"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "財務業績"
           }
         }
       }
     },
-    "soso": {
-      "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "ممل"
+    "Flight               times:" : {
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مواعيد الرحلات"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "so so"
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Flugzeiten:"
           }
         },
-        "en-AU": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "so-so"
+        "en-AU" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Flight times:"
           }
         },
-        "en-GB": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "so-so"
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Flight times:"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "aburrido"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Horarios de vuelo:"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Soso"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Heures de vol :"
           }
         },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Senza senso"
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "שעות הטיסה:"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "普通"
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Orari dei voli:"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "그저 그래"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "フライト時刻："
           }
         },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "sem graça"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "항공편 시간:"
           }
         },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Слишком"
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Horários de voo:"
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "soso"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Время вылета:"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "一般般"
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Avgångstider:"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "一般般"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "航班时间："
           }
         },
-        "he": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "סוסו"
-          }
-        }
-      }
-    },
-    "start exploring?": {
-      "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "هل تريد البدء باستكشاف؟"
-          }
-        },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Erkunden Sie los?"
-          }
-        },
-        "en-AU": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Start exploring?"
-          }
-        },
-        "en-GB": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Start exploring?"
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "¿Empezar a explorar?"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Commencer à explorer ?"
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Inizia a esplorare?"
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "探索を開始しますか？"
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "탐색 시작"
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Começar a explorar?"
-          }
-        },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Начать изучение?"
-          }
-        },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Börja utforska?"
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "开始探索？"
-          }
-        },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "開始探索？"
-          }
-        },
-        "he": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "התחל לחקור?"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "航班時間："
           }
         }
       }
     },
-    "Viberate on ring": {
-      "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "الاهتزاز عند الرنين"
+    "Français" : {
+
+    },
+    "Goodby World" : {
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "وداعاً يا عالم"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Vibrieren bei Klingeln"
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Auf Wiedersehen Welt"
           }
         },
-        "en-AU": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Vibrate on ring"
+        "en-AU" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Goodbye World"
           }
         },
-        "en-GB": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Vibrate on ring"
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Goodbye World"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Vibrar al sonar"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Adiós mundo"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Vibrer au sonnerie"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Au revoir monde"
           }
         },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Vibrare al suono"
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "להתראות עולם"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "着信時にバイブレーション"
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Arrivederci Mondo"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "진동 켜기"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "さようなら世界"
           }
         },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Vibrar ao tocar"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "작별합니다"
           }
         },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Вибрировать при звонке"
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Adeus Mundo"
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Vibrera vid samtal"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "До свидания, мир"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "响铃震动"
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Adjö värld"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "鈴響震動"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "再见世界"
           }
         },
-        "he": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "רטט בהשמעת צלצול"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "再見世界"
           }
         }
       }
     },
-    "VStack": {
-      "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "تجميع عمودي"
+    "Greetings" : {
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مرحباً"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "VStack"
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hallo"
           }
         },
-        "en-AU": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "VStack"
+        "en-AU" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "G'day"
           }
         },
-        "en-GB": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "VStack"
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hello"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "VStack"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hola"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "VStack"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bonjour"
           }
         },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "VStack"
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "שלום"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "縦積み"
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ciao"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "수직 스택"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "こんにちは"
           }
         },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "VStack"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "안녕하세요"
           }
         },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Вертикальный стек"
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Olá"
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "VStack"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Приветствие"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "垂直堆栈"
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hej"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "垂直堆疊"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "你好"
           }
         },
-        "he": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "ערימה אנכית"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "您好"
           }
         }
       }
     },
-    "Welcome to Swift Programming": {
-      "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "مرحباً بك في البرمجة بلغة سويفت"
+    "Hebrew" : {
+
+    },
+    "Hello" : {
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مرحباً"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Willkommen bei der Swift-Programmierung"
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hallo"
           }
         },
-        "en-AU": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Welcome to Swift Programming"
+        "en-AU" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "G'day"
           }
         },
-        "en-GB": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Welcome to Swift Programming"
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hello"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Bienvenido a Programación en Swift"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hola"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Bienvenue dans Swift"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bonjour"
           }
         },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Benvenuto in Swift Programming"
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "שלום"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Swift プログラミングへようこそ"
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ciao"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Swift 프로그래밍에 오신 것을 환영합니다"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "こんにちは"
           }
         },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Bem-vindo ao Swift"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "안녕하세요"
           }
         },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Добро пожаловать в Swift"
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Olá"
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Välkommen till Swift-programmering"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Привет"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "欢迎使用 Swift 编程"
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hej"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "歡迎使用 Swift 程式設計"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "你好"
           }
         },
-        "he": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "ברוכים הבאים לתכנות ב-Swift"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "您好"
           }
         }
       }
     },
-    "Welcome to SwiftUI": {
-      "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "مرحباً بك في سويفت واي"
+    "Hello there!" : {
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "أهلاً بك!"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Willkommen bei SwiftUI"
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hallo!"
           }
         },
-        "en-AU": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Welcome to SwiftUI"
+        "en-AU" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "G'day!"
           }
         },
-        "en-GB": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Welcome to SwiftUI"
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hello there!"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Bienvenido a SwiftUI"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hola"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Bienvenue dans SwiftUI"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bonjour !"
           }
         },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Benvenuto in SwiftUI"
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "שלום!"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "SwiftUIへようこそ"
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ciao!"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "SwiftUI 에 오신 것을 환영합니다"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "こんにちは！"
           }
         },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Bem-vindo ao SwiftUI"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "안녕하세요!"
           }
         },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Добро пожаловать в SwiftUI"
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Olá!"
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Välkommen till SwiftUI"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Здравствуйте!"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "欢迎来到SwiftUI"
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hej där!"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "歡迎使用 SwiftUI"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "你好"
           }
         },
-        "he": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "ברוכים הבאים ל-SwiftUI"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "您好"
           }
         }
       }
     },
-    "World": {
-      "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "العالم"
+    "Hello World, how are you?" : {
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مرحباً بالعالم، كيف حالك؟"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Welt"
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hallo Welt, wie geht es dir?"
           }
         },
-        "en-AU": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "World"
+        "en-AU" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "G'day world, how ya goin'?"
           }
         },
-        "en-GB": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "World"
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hello World, how are you?"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mundo"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hola Mundo, ¿cómo estás?"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Monde"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bonjour le monde, comment allez-vous ?"
           }
         },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mondo"
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "שלום עולם, מה שלומך?"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "世界"
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ciao mondo, come stai?"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "세계"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "こんにちは、お元気ですか？"
           }
         },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mundo"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "안녕하세요, 어떻게 지내세요?"
           }
         },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Мир"
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Olá Mundo, como você está?"
           }
         },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Värld"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Привет, мир! Как дела?"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "世界"
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hej världen, hur mår du?"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "世界"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "你好世界 你好吗"
           }
         },
-        "he": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "עולם"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "你好世界 你好嗎"
           }
         }
       }
+    },
+    "Hello World, how are You?" : {
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مرحباً بالعالم، كيف حالك؟"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hallo Welt, wie geht es dir?"
+          }
+        },
+        "en-AU" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "G'day world, how are ya?"
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hello World, how are you?"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hola Mundo, ¿cómo estás?"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bonjour le monde, comment allez-vous ?"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "שלום עולם, מה שלומך?"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ciao mondo, come stai?"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "こんにちは世界、お元気ですか？"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "안녕하세요, 어떻게 지내세요?"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Olá Mundo, como você está?"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Привет, мир! Как дела?"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hej världen, hur mår du?"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "你好世界 你好吗"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "你好世界 你好嗎"
+          }
+        }
+      }
+    },
+    "Hello, world" : {
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مرحباً، عالم"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hallo Welt"
+          }
+        },
+        "en-AU" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "G'day, world"
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hello, world"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hola mundo"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bonjour le monde"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "שלום עולם"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ciao mondo"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "こんにちは、世界"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "안녕하세요, 세상"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Olá, mundo"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Привет, мир"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hej, världen"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "你好世界"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "你好世界"
+          }
+        }
+      }
+    },
+    "Hello, World!" : {
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "أهلاً بالعالم!"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hallo Welt!"
+          }
+        },
+        "en-AU" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "G'day, world!"
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hello, World!"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hola, mundo"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bonjour, le monde !"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "שלום עולם!"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ciao, mondo!"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "こんにちは、世界！"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "안녕하세요, 세상!"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Olá, Mundo!"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Привет, мир!"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hej, världen!"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "你好世界"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "哈囉，世界！"
+          }
+        }
+      }
+    },
+    "HStack" : {
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تجميع أفقي"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "HStack"
+          }
+        },
+        "en-AU" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "HStack"
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "HStack"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "HStack"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "HStack"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "שורת מכלול"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "HStack"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "水平スタック"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "수평 스택"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "HStack"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Горизонтальный стек"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Horisontell stapel"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "水平堆栈"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "水平堆疊"
+          }
+        }
+      }
+    },
+    "Italiano" : {
+
+    },
+    "January" : {
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يناير"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Januar"
+          }
+        },
+        "en-AU" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "January"
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "January"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enero"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Janvier"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ינואר"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gennaio"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1月"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1월"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Janeiro"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Январь"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Januari"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "一月"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "一月"
+          }
+        }
+      }
+    },
+    "Label" : {
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "التسمية"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Beschriftung"
+          }
+        },
+        "en-AU" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Label"
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Label"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Etiqueta"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Libellé"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "תווית"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Etichetta"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ラベル"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "레이블"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rótulo"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Метка"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Etikett"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "标签"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "標籤"
+          }
+        }
+      }
+    },
+    "Learning how to bake" : {
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تعلم الخبز"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Backen lernen"
+          }
+        },
+        "en-AU" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Learn to bake"
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Learning to bake"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aprender a hornear"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apprendre à faire du pain"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ללמוד לאפות"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Imparare a cucinare in forno"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "お菓子作りの方法を学ぶ"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "베이킹 배우기"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aprender a assar"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Изучение выпечки"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lär dig baka"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "学习烘焙"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "學習烘焙"
+          }
+        }
+      }
+    },
+    "London" : {
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "لندن"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "London"
+          }
+        },
+        "en-AU" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "London"
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "London"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Londres"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Londres"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "לונדון"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Londra"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ロンドン"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "런던"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Londres"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Лондон"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "London"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "伦敦"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "倫敦"
+          }
+        }
+      }
+    },
+    "March" : {
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مارس"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "März"
+          }
+        },
+        "en-AU" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "March"
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "March"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Marzo"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mars"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "מרץ"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Marzo"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "三月"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "3월"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Março"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Март"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mars"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "三月"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "三月"
+          }
+        }
+      }
+    },
+    "Português" : {
+
+    },
+    "Programming recipes" : {
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "وصفات البرمجة"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Programmierrezepte"
+          }
+        },
+        "en-AU" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Coding recipes"
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Programming recipes"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Recetas de programación"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Recettes de programmation"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "מתכונים לתכנות"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ricette di programmazione"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "プログラミングレシピ"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "프로그래밍 레시피"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Receitas de programação"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Рецепты программирования"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Programmeringsrecept"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "编程食谱"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "程式食譜"
+          }
+        }
+      }
+    },
+    "Q1 Sales" : {
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مبيعات الربع الأول"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Umsatz Q1"
+          }
+        },
+        "en-AU" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Q1 Sales"
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Q1 Sales"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ventas"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ventes T1"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "מכירות רבעון 1"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vendite Q1"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "第１四半期売上高"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "판매 실적"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vendas T1"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Продажи за 1 квартал"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Försäljning Q1"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Q1销售额"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Q1銷售一覽"
+          }
+        }
+      }
+    },
+    "Sample Text" : {
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "نص نموذجي"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Beispieltext"
+          }
+        },
+        "en-AU" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Settings"
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sample Text"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Texto de ejemplo"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Exemple de texte"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "טקסט לדוגמה"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Esempio"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "サンプルテキスト"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "샘플 텍스트"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Exemplo"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Образец текста"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Exempeltext"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "样本文本"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "範例文字"
+          }
+        }
+      }
+    },
+    "soso" : {
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ممل"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "so so"
+          }
+        },
+        "en-AU" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "so-so"
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "so-so"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "aburrido"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Soso"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "סוסו"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Senza senso"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "普通"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "그저 그래"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "sem graça"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Слишком"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "soso"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "一般般"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "一般般"
+          }
+        }
+      }
+    },
+    "start exploring?" : {
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "هل تريد البدء باستكشاف؟"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Erkunden Sie los?"
+          }
+        },
+        "en-AU" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Start exploring?"
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Start exploring?"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "¿Empezar a explorar?"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Commencer à explorer ?"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "התחל לחקור?"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Inizia a esplorare?"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "探索を開始しますか？"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "탐색 시작"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Começar a explorar?"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Начать изучение?"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Börja utforska?"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "开始探索？"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "開始探索？"
+          }
+        }
+      }
+    },
+    "Svenska" : {
+
+    },
+    "Viberate on ring" : {
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الاهتزاز عند الرنين"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vibrieren bei Klingeln"
+          }
+        },
+        "en-AU" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vibrate on ring"
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vibrate on ring"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vibrar al sonar"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vibrer au sonnerie"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "רטט בהשמעת צלצול"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vibrare al suono"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "着信時にバイブレーション"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "진동 켜기"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vibrar ao tocar"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Вибрировать при звонке"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vibrera vid samtal"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "响铃震动"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "鈴響震動"
+          }
+        }
+      }
+    },
+    "VStack" : {
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تجميع عمودي"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "VStack"
+          }
+        },
+        "en-AU" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "VStack"
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "VStack"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "VStack"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "VStack"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ערימה אנכית"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "VStack"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "縦積み"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "수직 스택"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "VStack"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Вертикальный стек"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "VStack"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "垂直堆栈"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "垂直堆疊"
+          }
+        }
+      }
+    },
+    "Welcome to Swift Programming" : {
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مرحباً بك في البرمجة بلغة سويفت"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Willkommen bei der Swift-Programmierung"
+          }
+        },
+        "en-AU" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Welcome to Swift Programming"
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Welcome to Swift Programming"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bienvenido a Programación en Swift"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bienvenue dans Swift"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ברוכים הבאים לתכנות ב-Swift"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Benvenuto in Swift Programming"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Swift プログラミングへようこそ"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Swift 프로그래밍에 오신 것을 환영합니다"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bem-vindo ao Swift"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Добро пожаловать в Swift"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Välkommen till Swift-programmering"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "欢迎使用 Swift 编程"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "歡迎使用 Swift 程式設計"
+          }
+        }
+      }
+    },
+    "Welcome to SwiftUI" : {
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مرحباً بك في سويفت واي"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Willkommen bei SwiftUI"
+          }
+        },
+        "en-AU" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Welcome to SwiftUI"
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Welcome to SwiftUI"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bienvenido a SwiftUI"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bienvenue dans SwiftUI"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ברוכים הבאים ל-SwiftUI"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Benvenuto in SwiftUI"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "SwiftUIへようこそ"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "SwiftUI 에 오신 것을 환영합니다"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bem-vindo ao SwiftUI"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Добро пожаловать в SwiftUI"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Välkommen till SwiftUI"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "欢迎来到SwiftUI"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "歡迎使用 SwiftUI"
+          }
+        }
+      }
+    },
+    "World" : {
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "العالم"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Welt"
+          }
+        },
+        "en-AU" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "World"
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "World"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mundo"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Monde"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "עולם"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mondo"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "世界"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "세계"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mundo"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Мир"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Värld"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "世界"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "世界"
+          }
+        }
+      }
+    },
+    "Русский" : {
+
+    },
+    "العربية" : {
+
+    },
+    "한국어" : {
+
+    },
+    "日本語" : {
+
+    },
+    "简体中文" : {
+
+    },
+    "繁体中文" : {
+
     }
   },
-  "version": "1.3"
+  "version" : "1.3"
 }
